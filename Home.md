@@ -11,3 +11,6 @@ https://developer.android.com/guide/index.html
 
 Google APIs for Android - com.google.android.gms.maps
 https://developers.google.com/android/reference/com/google/android/gms/maps/package-summary?hl=ja
+
+Google APIs for Android - com.google.android.gms.maps.model
+https://developers.google.com/android/reference/com/google/android/gms/maps/model/package-summary?hl=ja
