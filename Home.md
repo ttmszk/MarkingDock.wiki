@@ -5,3 +5,9 @@ https://github.com/ttmszk/MarkingDock/labels
 
 組み込みアイコン
 https://sites.google.com/site/technoute/android/icon/drawable
+
+Android 入門
+https://developer.android.com/guide/index.html
+
+Google APIs for Android
+https://developers.google.com/android/reference/com/google/android/gms/maps/package-summary?hl=ja
