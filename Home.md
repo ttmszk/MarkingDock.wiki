@@ -1,5 +1,7 @@
 Welcome to the MarkingDock wiki!
 
+
+
 ラベルを編集する
 https://github.com/ttmszk/MarkingDock/labels
 
@@ -14,3 +16,6 @@ https://developers.google.com/android/reference/com/google/android/gms/maps/pack
 
 Google APIs for Android - com.google.android.gms.maps.model
 https://developers.google.com/android/reference/com/google/android/gms/maps/model/package-summary?hl=ja
+
+Places API Web Service
+https://developers.google.com/places/web-service/?hl=ja
