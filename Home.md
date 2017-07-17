@@ -19,3 +19,6 @@ https://developers.google.com/android/reference/com/google/android/gms/maps/mode
 
 Places API Web Service
 https://developers.google.com/places/web-service/?hl=ja
+
+メニュー関連の改修で見るポイント
+　
