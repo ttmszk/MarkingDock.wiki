@@ -21,4 +21,5 @@ Places API Web Service
 https://developers.google.com/places/web-service/?hl=ja
 
 メニュー関連の改修で見るポイント
-　
+　MainActivity#onPrepareOptionsMenu
+  Mode#prepareMenu
